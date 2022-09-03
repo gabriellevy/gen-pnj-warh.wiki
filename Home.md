@@ -7,7 +7,11 @@ A faire :
 2 calcul des caractéristiques du perso
  * de celles non sélectionnées (race, profession...)
  * des caracs et compétences de base (selon race, profession, niveau)
+* nom
+* âge
 
+3. Affiche de toutes ces informations  plus
+* niveau social
 
 
 
