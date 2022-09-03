@@ -12,6 +12,7 @@ A faire :
 
 3. Affiche de toutes ces informations  plus
 * niveau social
+* portrait
 
 
 
