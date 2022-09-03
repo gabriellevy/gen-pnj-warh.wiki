@@ -1,4 +1,4 @@
-A faire : 
+## A faire : 
 
 1 page de sélection de chaque carac. Jamais l'utilisateur n'est obligé de sélectionner un choix.
  * race (sinon aléatoire classique)
@@ -14,7 +14,11 @@ A faire :
 * niveau social
 * portrait
 
-
-
 ### Bonus
 * permettre de sélectionner juste une zone géographique et faire que ça affecte les pourcentages de chance de chque race, profession etc
+
+## Bonus un jour
+
+   * sauvegarde du résultat final en pdf ??
+   * jouer une musique selon la coterie sélectionnée
+
