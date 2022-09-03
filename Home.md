@@ -1,4 +1,16 @@
-## A faire : 
+# A faire : 
+
+## Facile
+
+### ajouter les portraits
+* bretonniens
+* empire
+* halfelins
+* nains
+* hauts elfes
+* elfes sylvains
+
+## Général
 
 1 page de sélection de chaque carac. Jamais l'utilisateur n'est obligé de sélectionner un choix.
  * race (sinon aléatoire classique)
