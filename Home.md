@@ -10,6 +10,11 @@
 * hauts elfes
 * elfes sylvains
 
+### Gérer les noms
+* halfelins
+* empire
+* nains
+
 ## Général
 
 1 page de sélection de chaque carac. Jamais l'utilisateur n'est obligé de sélectionner un choix.
