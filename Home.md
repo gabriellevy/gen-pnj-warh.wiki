@@ -13,7 +13,6 @@
 ### Gérer les noms
 * halfelins
 * empire
-* nains
 
 ## Général
 
