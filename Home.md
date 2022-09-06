@@ -1,5 +1,8 @@
 # A faire : 
 
+## prioritaire
+* portraits dépendants des métiers (tenter avec empire)
+
 ## Facile
 
 ### ajouter les portraits
@@ -17,7 +20,7 @@
 ## Général
 
 * sélection aléatoire automatique au début
- * grade de profession
+* grade de profession
 * compétences
 * effet de la profession sur caracs et compétences
 * niveau social
