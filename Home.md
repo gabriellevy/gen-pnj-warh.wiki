@@ -30,5 +30,3 @@
 
 ## Bonus un jour
    * sauvegarde du résultat final en pdf ??
-   * jouer une musique selon la coterie sélectionnée
-
