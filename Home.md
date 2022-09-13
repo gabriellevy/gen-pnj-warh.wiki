@@ -1,8 +1,5 @@
 # A faire : 
 
-## prioritaire
-* portraits dépendants des métiers (tenter avec empire)
-
 ## Facile
 
 ### ajouter les portraits
