@@ -18,7 +18,7 @@
 
 ## Général
 
-* sélection aléatoire automatique au début
+* formulaire moins moche, avec une manière de changer âge et poids de manière plus instinctive
 * grade de profession
 * compétences
 * effet de la profession sur caracs et compétences
