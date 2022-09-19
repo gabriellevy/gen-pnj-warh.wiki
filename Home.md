@@ -4,7 +4,6 @@
 
 ### ajouter les portraits
 * bretonniens
-* empire
 * halfelins
 * nains
 * hauts elfes
