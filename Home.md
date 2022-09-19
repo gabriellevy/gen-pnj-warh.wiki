@@ -3,7 +3,6 @@
 ## Facile
 
 ### ajouter les portraits
-* bretonniens
 * halfelins
 * nains
 * hauts elfes
