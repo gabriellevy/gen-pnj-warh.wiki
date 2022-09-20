@@ -13,7 +13,6 @@
 * halfelins selon le pdf Kit aventurier
 * mettre à jour les prénoms elfes selon le pdf Kit aventurier
 * mettre à jour les prénoms elfes sylvains selon le pdf Kit aventurier
-* mettre à jour les prénoms nains selon le pdf Kit aventurier
 
 ## Général
 
