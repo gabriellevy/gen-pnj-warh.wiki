@@ -5,7 +5,7 @@
 ### limitations des classes dispo selon la race 
 reste a faire pour :  
 * haut elfes
-* elfes sylvains
+* (pourrait être modifié pour les bretonniens)
 
 ### ajouter les portraits
 * nains
