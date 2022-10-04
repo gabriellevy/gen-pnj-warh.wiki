@@ -4,7 +4,6 @@
 
 ### limitations des classes dispo selon la race 
 reste a faire pour :  
-* humains (empire  + bretonniens ?)
 * haut elfes
 * elfes sylvains
 
