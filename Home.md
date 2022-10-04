@@ -2,6 +2,12 @@
 
 ## Facile
 
+### limitations des classes dispo selon la race 
+reste a faire pour :  
+* humains (empire car bretonniens ?)
+* halfelins
+* haut elfes
+* elfes sylvains
 
 ### ajouter les portraits
 * nains
