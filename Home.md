@@ -2,6 +2,7 @@
 
 ## Facile
 
+
 ### ajouter les portraits
 * nains
 * empire
@@ -22,7 +23,6 @@
 * compétences
 * effet de la profession sur caracs et compétences
 * niveau social
-* limitations des classes dispo selon la race
 
 ## Niveau supérieur
 * sauvegarde en un clic (par exemple via une capture d'écran png qui va dans un dossier de sauvegarde prédéfini)
