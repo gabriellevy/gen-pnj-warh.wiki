@@ -2,11 +2,6 @@
 
 ## Facile
 
-### limitations des classes dispo selon la race 
-reste a faire pour :  
-* haut elfes
-* (pourrait être modifié pour les bretonniens)
-
 ### ajouter les portraits
 * nains
 * empire
