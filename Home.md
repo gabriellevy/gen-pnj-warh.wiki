@@ -9,6 +9,7 @@
 * hauts elfes
 * elfes sylvains
 * chercher des types de personnages sans portrait correct et les ajouter
+* scanner mes livres et ajouter les portraits
 
 ### Gérer les noms
 * halfelins selon le pdf Kit aventurier
@@ -26,7 +27,7 @@
 ## Niveau supérieur
 * sauvegarde en un clic (par exemple via une capture d'écran png qui va dans un dossier de sauvegarde prédéfini)
 * permettre de sélectionner juste une zone géographique et faire que ça affecte les pourcentages de chance de chque race, profession etc
-* Faire des générateurs combinés par exemple "intérieur de taverne de Ubersreik" qui génère 2D10 personnages élatoires et enregistre leur capture d'écran quelque part
+* Faire des générateurs combinés par exemple "intérieur de taverne de Ubersreik" qui génère 2D10 personnages aléatoires et enregistre leur capture d'écran quelque part
 
 ## Bonus un jour
    * sauvegarde du résultat final en pdf ??
