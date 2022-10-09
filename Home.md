@@ -12,7 +12,6 @@
 * scanner mes livres et ajouter les portraits
 
 ### Gérer les noms
-* halfelins selon le pdf Kit aventurier
 * mettre à jour les prénoms elfes selon le pdf Kit aventurier
 * mettre à jour les prénoms elfes sylvains selon le pdf Kit aventurier
 
