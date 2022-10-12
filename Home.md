@@ -5,7 +5,6 @@
 ### ajouter les portraits
 * nains
 * empire
-* halfelins
 * hauts elfes
 * elfes sylvains
 * chercher des types de personnages sans portrait correct et les ajouter
