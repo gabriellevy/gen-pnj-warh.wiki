@@ -19,7 +19,7 @@
 
 * formulaire moins moche, avec une manière de changer âge et poids de manière plus instinctive
 * grade de profession
-* compétences
+* remplacer les compétences dans lstComp (avec description etc ?)
 * effet de la profession sur caracs et compétences
 * niveau social
 
