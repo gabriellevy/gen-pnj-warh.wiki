@@ -27,6 +27,7 @@
 
 * permettre de sélectionner juste une zone géographique et faire que ça affecte les pourcentages de chance de chque race, profession etc
 * Faire des générateurs combinés par exemple "intérieur de taverne de Ubersreik" qui génère 2D10 personnages aléatoires et enregistre leur capture d'écran quelque part
+* ajouter des traits de caractères et des traits physiques voire des types génériques de persos (du genre Angelo de "le hussard sur les toits")
 
 ## Bonus un jour
    * sauvegarde du résultat final en pdf ??
