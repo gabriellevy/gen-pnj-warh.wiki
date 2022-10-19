@@ -3,6 +3,7 @@
 ## Facile
 
 ### ajouter les portraits
+* bretonniens
 * elfes sylvains
 * chercher des types de personnages sans portrait correct et les ajouter
 * scanner mes livres et ajouter les portraits
