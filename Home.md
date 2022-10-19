@@ -3,8 +3,6 @@
 ## Facile
 
 ### ajouter les portraits
-* nains
-* hauts elfes
 * elfes sylvains
 * chercher des types de personnages sans portrait correct et les ajouter
 * scanner mes livres et ajouter les portraits
