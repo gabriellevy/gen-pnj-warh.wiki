@@ -20,6 +20,7 @@
 * remplacer les compétences dans lstComp (avec description etc ?)
 * effet de la profession sur caracs et compétences
 * niveau social
+* ajouter le lieu de naissance pour les humains (cf p11 livre de l'aventurier)
 
 ## Niveau supérieur
 * sauvegarde en un clic (par exemple via une capture d'écran png qui va dans un dossier de sauvegarde prédéfini) +> ou alors crer un perso dans une autre fenêtre avec sa description contenue dans un url => ainsi la sauvegarde se fait par sauvegarde dans les favoris et on peut en faire plein d'un coup !
