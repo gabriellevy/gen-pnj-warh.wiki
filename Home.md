@@ -14,6 +14,7 @@
 
 ## Général
 
+* suivre la création de perso pas à pas
 * formulaire moins moche, avec une manière de changer âge et poids de manière plus instinctive
 * grade de profession
 * remplacer les compétences dans lstComp (avec description etc ?)
