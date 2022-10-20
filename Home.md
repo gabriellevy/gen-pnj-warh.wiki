@@ -8,10 +8,6 @@
 * chercher des types de personnages sans portrait correct et les ajouter
 * scanner mes livres et ajouter les portraits
 
-### Gérer les noms
-* mettre à jour les prénoms elfes selon le pdf Kit aventurier
-* mettre à jour les prénoms elfes sylvains selon le pdf Kit aventurier
-
 ## Général
 
 * suivre la création de perso pas à pas
