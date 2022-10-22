@@ -2,6 +2,8 @@
 
 ## Facile
 
+* ajouter tous les grades d'évolution de carrière dans lstClasses.js (prochain = artisan)
+
 ### ajouter les portraits
 * bretonniens
 * elfes sylvains
