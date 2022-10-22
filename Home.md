@@ -13,8 +13,8 @@
 
 ## Général
 
-* suivre la création de perso pas à pas
 * formulaire moins moche, avec une manière de changer âge et poids de manière plus instinctive
+* suivre la création de perso pas à pas
 * effet de la profession sur caracs et compétences
 * niveau social
 * ajouter le lieu de naissance pour les humains (cf p11 livre de l'aventurier)
