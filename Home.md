@@ -2,7 +2,7 @@
 
 ## Facile
 
-* ajouter tous les grades d'évolution de carrière dans lstClasses.js (prochain = artisan)
+* ajouter tous les grades d'évolution de carrière dans lstClasses.js (prochain = apothicaire)
 * remplacer les compétences dans lstComps.js => prochaine "athlétisme" p118
 * ajouter des régions (avec des pourcentage de races déduits) (cf le lieu de naissance pour les humains (cf p11 livre de l'aventurier))
 
