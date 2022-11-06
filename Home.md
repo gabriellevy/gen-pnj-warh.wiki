@@ -1,6 +1,3 @@
-# Bug
-* changer le sexe du perso ne régénère plus son nom
-
 # A faire : 
 
 ## Facile
