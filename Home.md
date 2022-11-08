@@ -3,7 +3,6 @@
 ## Facile
 
 * remplacer les compétences dans lstComps.js => prochaine "athlétisme" p118
-* ajouter des régions (avec des pourcentage de races déduits) (cf le lieu de naissance pour les humains (cf p11 livre de l'aventurier))
 
 ### ajouter les portraits
 * bretonniens
@@ -15,6 +14,8 @@
 * suivre la création de perso pas à pas
 * effet de la profession sur caracs et compétences
 * niveau social
+* ajouter des régions et villes d'origine (cf le lieu de naissance pour les humains (cf p11 livre de l'aventurier))
+* ajouter des caracs brégées prises sur le panneau de MJ
 
 ## Niveau supérieur
 * sauvegarde en un clic (par exemple via une capture d'écran png qui va dans un dossier de sauvegarde prédéfini) +> ou alors crer un perso dans une autre fenêtre avec sa description contenue dans un url => ainsi la sauvegarde se fait par sauvegarde dans les favoris et on peut en faire plein d'un coup !
