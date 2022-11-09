@@ -1,5 +1,8 @@
 # A faire : 
 
+## Bug
+* âge non répercutés dans l'interface du bas quand il est régénéré pour une faction quelconque
+
 ## Facile
 
 * remplacer les compétences dans lstComps.js => prochaine "athlétisme" p118
@@ -15,8 +18,7 @@
 * effet de la profession sur caracs et compétences
 * niveau social
 * ajouter des régions et villes d'origine (cf le lieu de naissance pour les humains (cf p11 livre de l'aventurier))
-* ajouter des caracs brégées prises sur le panneau de MJ
-* âge non répercutés dans l'interface du bas quand il est régénéré pour une faction quelconque
+* ajouter des caracs abrégées prises sur le panneau de MJ
 * police plus germanique ?
 * boutons et dropbox plus dans le thème ?
 
