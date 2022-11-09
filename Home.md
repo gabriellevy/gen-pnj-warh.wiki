@@ -5,7 +5,7 @@
 
 ## Facile
 
-* remplacer les compétences dans lstComps.js => prochaine "athlétisme" p118
+* remplacer les compétences dans lstComps.js => prochaine "emprise sur les animaux" p122
 
 ### ajouter les portraits
 * bretonniens
