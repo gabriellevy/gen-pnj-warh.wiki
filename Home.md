@@ -13,7 +13,6 @@
 
 ## Général
 
-* boutons et dropbox plus dans le thème ?
 * effet de la profession sur caracs 
 * effets de la profession sur les compétences
 * suivre la création de perso pas à pas
