@@ -1,7 +1,6 @@
 # A faire : 
 
-## Bug
-* âge non répercutés dans l'interface du bas quand il est régénéré pour une faction quelconque
+## Bugs
 
 ## Facile
 
