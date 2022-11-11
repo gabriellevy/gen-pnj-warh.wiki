@@ -13,13 +13,12 @@
 
 ## Général
 
+* boutons et dropbox plus dans le thème ?
 * effet de la profession sur caracs 
 * effets de la profession sur les compétences
 * suivre la création de perso pas à pas
 * ajouter des régions et villes d'origine (cf le lieu de naissance pour les humains (cf p11 livre de l'aventurier))
 * ajouter des caracs abrégées prises sur le panneau de MJ
-* police plus germanique ?
-* boutons et dropbox plus dans le thème ?
 
 ## Niveau supérieur
 * sauvegarde en un clic (par exemple via une capture d'écran png qui va dans un dossier de sauvegarde prédéfini) +> ou alors crer un perso dans une autre fenêtre avec sa description contenue dans un url => ainsi la sauvegarde se fait par sauvegarde dans les favoris et on peut en faire plein d'un coup !
@@ -29,3 +28,4 @@
 
 ## Bonus un jour
    * sauvegarde du résultat final en pdf ??
+* police plus germanique ?
