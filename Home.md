@@ -15,7 +15,6 @@
 
 * suivre la création de perso pas à pas
 * effet de la profession sur caracs et compétences
-* niveau social
 * ajouter des régions et villes d'origine (cf le lieu de naissance pour les humains (cf p11 livre de l'aventurier))
 * ajouter des caracs abrégées prises sur le panneau de MJ
 * police plus germanique ?
