@@ -4,8 +4,7 @@
 
 ## Facile
 
-* remplacer les compétences dans lstComps.js => prochaine "emprise sur les animaux" p122
-* ajouter els caracs affectées par els professions dans lstClasses.js (seul agitateur est fait)
+* ajouter les caracs affectées par les professions dans lstClasses.js (seul agitateur est fait)
 
 ### ajouter les portraits
 * bretonniens
@@ -15,6 +14,8 @@
 ## Général
 
 * effets de la profession sur les compétences
+* ajouter les talents
+* effets de la profession sur les talents
 * suivre la création de perso pas à pas
 * ajouter des régions et villes d'origine (cf le lieu de naissance pour les humains (cf p11 livre de l'aventurier))
 * ajouter des caracs abrégées prises sur le panneau de MJ
