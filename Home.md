@@ -4,8 +4,6 @@
 
 ## Facile
 
-* ajouter les caracs affectées par les professions dans lstClasses.js (seul agitateur est fait)
-
 ### ajouter les portraits
 * nains
 * bretonniens
