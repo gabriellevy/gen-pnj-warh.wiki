@@ -3,7 +3,6 @@
 ## Bugs
 
 ## Facile
-* effets de la profession sur les compétences
 * liste des compétences par carrière (seulement agitateur de fait)
 
 ### ajouter les portraits
@@ -14,6 +13,7 @@
 
 ## Général
 
+* ajouter la carac correspondante a la valeur de compétence finale
 * détailler les compétences groupées en plusieurs compétences
 * ajouter les talents
 * effets de la profession sur les talents
