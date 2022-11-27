@@ -3,6 +3,8 @@
 ## Bugs
 
 ## Facile
+* effets de la profession sur les compétences
+* liste des compétences par carrière (seulement agitateur de fait)
 
 ### ajouter les portraits
 * nains
@@ -12,7 +14,7 @@
 
 ## Général
 
-* effets de la profession sur les compétences
+* détailler les compétences groupées en plusieurs compétences
 * ajouter les talents
 * effets de la profession sur les talents
 * suivre la création de perso pas à pas
