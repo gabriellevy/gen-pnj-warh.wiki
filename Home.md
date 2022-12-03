@@ -3,7 +3,7 @@
 ## Bugs
 
 ## Facile
-* liste des compétences par carrière (seulement agitateur de fait)
+* liste des compétences par carrière (citadins faits)
 
 ### ajouter les portraits
 * nains
