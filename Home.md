@@ -6,7 +6,6 @@
 * liste des compétences par carrière (citadins faits)
 
 ### ajouter les portraits
-* nains
 * bretonniens
 * elfes sylvains
 * scanner mes livres et ajouter les portraits
