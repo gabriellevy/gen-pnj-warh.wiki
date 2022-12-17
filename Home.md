@@ -12,8 +12,6 @@
 
 ## Général
 
-* ajouter la carac correspondante a la valeur de compétence finale
-* détailler les compétences groupées en plusieurs compétences
 * ajouter les talents
 * effets de la profession sur les talents
 * suivre la création de perso pas à pas
