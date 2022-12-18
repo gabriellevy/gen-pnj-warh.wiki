@@ -3,7 +3,7 @@
 ## Bugs
 
 ## Facile
-* liste des compétences par carrière (prochain à faire = soldat)
+* liste des compétences par carrière (prochain à faire = patrouilleur routier)
 
 ### ajouter les portraits
 * bretonniens
