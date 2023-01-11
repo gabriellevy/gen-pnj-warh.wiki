@@ -3,7 +3,7 @@
 ## Bugs
 
 ## Facile
-* liste des compétences par carrière (prochain à faire = nonne)
+* liste des compétences par carrière (prochain à faire = femme du fleuve)
 
 ### ajouter les portraits
 * bretonniens
