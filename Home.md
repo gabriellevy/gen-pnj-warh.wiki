@@ -3,7 +3,7 @@
 ## Bugs
 
 ## Facile
-* liste des compétences par carrière (prochain à faire = charlatan)
+* liste des compétences par carrière (prochain à faire = pilleur de tombes)
 
 ### ajouter les portraits
 * bretonniens
