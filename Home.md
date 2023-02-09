@@ -3,7 +3,7 @@
 ## Bugs
 
 ## Facile
-* liste des compétences par carrière (prochain à faire = pilleur de tombes)
+* liste des compétences par carrière (prochain à faire = bailli)
 
 ### ajouter les portraits
 * bretonniens
