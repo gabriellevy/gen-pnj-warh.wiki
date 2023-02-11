@@ -3,7 +3,6 @@
 ## Bugs
 
 ## Facile
-* liste des compétences par carrière (prochain à faire = bailli)
 
 ### ajouter les portraits
 * bretonniens
@@ -26,5 +25,5 @@
 * images spécifiques aux niveaux de carrières
 
 ## Bonus un jour
-   * sauvegarde du résultat final en pdf ??
+* sauvegarde du résultat final en pdf ??
 * police plus germanique ?
