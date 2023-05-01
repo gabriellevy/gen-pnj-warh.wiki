@@ -4,6 +4,8 @@
 
 ## Facile
 
+* ajouter les tiléens
+
 ### ajouter les portraits
 * bretonniens
 * elfes sylvains
