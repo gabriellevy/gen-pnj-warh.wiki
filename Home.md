@@ -3,6 +3,7 @@
 ## Bugs
 
 ## Facile
+* +++ =======> ajouter les middenheimers, nordland etc
 
 * ajouter les tiléens
 
