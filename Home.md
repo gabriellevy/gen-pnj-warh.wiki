@@ -26,6 +26,7 @@
 * Faire des générateurs combinés par exemple "intérieur de taverne de Ubersreik" qui génère 2D10 personnages aléatoires et enregistre leur capture d'écran quelque part
 * ajouter des traits de caractères et des traits physiques voire des types génériques de persos (du genre Angelo de "le hussard sur les toits")
 * images spécifiques aux niveaux de carrières
+* permission d'éditer els compétences et d'ajouter des traits manuellement
 
 ## Bonus un jour
 * sauvegarde du résultat final en pdf ??
