@@ -2,6 +2,8 @@
 
 ## Bugs
 
+Les points de blessures sont manifestement bugués => en tout cas pour un capitaineque j'ai généré c'était bien trop bas
+
 ## Facile
 * +++ =======> ajouter les middenheimers, nordland etc
 
