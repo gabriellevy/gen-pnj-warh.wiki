@@ -3,7 +3,6 @@
 ## Bugs
 
 ## Facile
-* middenheim =======> ajouter les middenlanders, nordlanders etc
 * ajouter les carrières des archives de l'empire (et les clan hobbits?)
 * ajouter les tiléens
 
