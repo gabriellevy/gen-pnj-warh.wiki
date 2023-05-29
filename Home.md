@@ -14,6 +14,7 @@
 
 ## Général
 
+* ajouter les gnomes de nuits agitées
 * ajouter les talents
 * effets de la profession sur les talents
 * compétences de base selon la faction lors de la création de perso (attention aux compétences de middenheim p148 pour les mecs du nord)
