@@ -3,7 +3,7 @@
 ## Bugs
 
 ## Facile
-* ajouter les carrières des archives de l'empire (et les clan hobbits?)
+* ajouter les carrières patrouilleurs des karaks, rodeur fantôme (et les clan hobbits?)
 * ajouter les tiléens
 
 ### ajouter les portraits
