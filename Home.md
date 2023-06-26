@@ -4,7 +4,6 @@
 
 ## Facile
 * ajouter les carrières rodeur fantôme (et les clan hobbits?)
-* bouton coterie pour nordland
 * ajouter les tiléens
 
 ### ajouter les portraits
