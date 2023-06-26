@@ -3,7 +3,8 @@
 ## Bugs
 
 ## Facile
-* ajouter les carrières patrouilleurs des karaks, rodeur fantôme (et les clan hobbits?)
+* ajouter les carrières rodeur fantôme (et les clan hobbits?)
+* bouton coterie pour middenland et nordland
 * ajouter les tiléens
 
 ### ajouter les portraits
