@@ -12,6 +12,8 @@
 
 ## Général
 
+* - affichage du perso généré dans nouvelle fenêtre ou zone imprimable à part
+=> mode impression qui cache les boutons du bas et le fond (qui devient blanc)
 * ajouter les gnomes de nuits agitées
 * ajouter les talents
 * effets de la profession sur les talents
