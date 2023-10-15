@@ -1,6 +1,6 @@
 # En cours : 
 
-* ajouter les talents
+* ajouter les talents (j'en suis à : artisan)
 
 # A faire : 
 
