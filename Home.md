@@ -25,6 +25,8 @@
 * ajouter des caracs abrégées prises sur le panneau de MJ
 * passer à webstorm
 * ajouter les clans hobbits
+* effet des talents sur les caracs (puis les mettre en italique smi cachés)
+* mettre en valeur/en gras les talents importants
 
 ## Niveau supérieur
 * sauvegarde en un clic (par exemple via une capture d'écran png qui va dans un dossier de sauvegarde prédéfini) +> ou alors crer un perso dans une autre fenêtre avec sa description contenue dans un url => ainsi la sauvegarde se fait par sauvegarde dans les favoris et on peut en faire plein d'un coup !
