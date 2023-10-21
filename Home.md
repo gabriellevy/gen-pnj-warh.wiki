@@ -1,9 +1,5 @@
 # En cours : 
 
-* rapprocher l'affichage de celui des persos officiels (plus en "fiche" verticale avec les caracs en lignes
-* affichage du perso généré dans nouvelle fenêtre ou zone imprimable à part
-=> mode impression qui cache les boutons du bas et le fond (qui devient blanc)
-
 * ajouter les talents (j'en suis à : bourgeois)
 
 # A faire : 
