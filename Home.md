@@ -1,5 +1,9 @@
 # En cours : 
 
+* rapprocher l'affichage de celui des persos officiels (plus en "fiche" verticale avec les caracs en lignes
+* affichage du perso généré dans nouvelle fenêtre ou zone imprimable à part
+=> mode impression qui cache les boutons du bas et le fond (qui devient blanc)
+
 * ajouter les talents (j'en suis à : bourgeois)
 
 # A faire : 
@@ -15,10 +19,6 @@
 * scanner mes livres et ajouter les portraits
 
 ## Général
-
-* rapprocher l'affichage de celui des persos officiels (plus en "fiche" verticale avec les caracs en lignes
-* affichage du perso généré dans nouvelle fenêtre ou zone imprimable à part
-=> mode impression qui cache les boutons du bas et le fond (qui devient blanc)
 * ajouter les gnomes de nuits agitées
 * compétences de base selon la faction lors de la création de perso (attention aux compétences de middenheim p148 pour les mecs du nord)
 * suivre la création de perso pas à pas
