@@ -32,5 +32,4 @@
 * permission d'éditer les compétences et d'ajouter des talents et traits manuellement
 
 ## Bonus un jour
-* sauvegarde du résultat final en pdf ??
 * police plus germanique ?
