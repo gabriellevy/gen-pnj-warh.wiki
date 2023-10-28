@@ -1,6 +1,6 @@
 # En cours : 
 
-* ajouter les talents (j'en suis à : mendiant)
+* ajouter les talents (j'en suis à : milicien)
 
 # A faire : 
 
