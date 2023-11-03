@@ -1,6 +1,6 @@
 # En cours : 
 
-* ajouter les talents (j'en suis à : intendant)
+* ajouter les talents (j'en suis à : cavalier)
 
 # A faire : 
 
