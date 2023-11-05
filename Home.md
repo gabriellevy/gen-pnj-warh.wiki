@@ -1,6 +1,8 @@
 # En cours : 
 
 * ajouter les talents (j'en suis à : cavalier)
+* passer en material ui emotion
+* ajouter les gnomes de nuits agitées
 
 # A faire : 
 
@@ -15,10 +17,8 @@
 * scanner mes livres et ajouter les portraits
 
 ## Général
-* ajouter les gnomes de nuits agitées
 * ajouter des régions et villes d'origine (cf le lieu de naissance pour les humains (cf p11 livre de l'aventurier))
 * ajouter des caracs abrégées prises sur le panneau de MJ
-* passer à webstorm
 * ajouter les clans hobbits
 #### après ajout des talents : 
 * suivre la création de perso pas à pas
