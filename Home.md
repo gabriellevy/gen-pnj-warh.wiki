@@ -20,6 +20,7 @@
 * ajouter des régions et villes d'origine (cf le lieu de naissance pour les humains (cf p11 livre de l'aventurier))
 * ajouter des caracs abrégées prises sur le panneau de MJ
 * ajouter les clans hobbits
+* ajout de mutations, carrières autres que joueurs ??
 #### après ajout des talents : 
 * suivre la création de perso pas à pas
 * compétences de base selon la faction lors de la création de perso (attention aux compétences de middenheim p148 pour les mecs du nord)
