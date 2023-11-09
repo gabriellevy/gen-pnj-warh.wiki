@@ -1,6 +1,6 @@
 # En cours : 
 
-* ajouter les talents (j'en suis à : spadassin)
+* ajouter les talents (j'en suis à : colporteur)
 * passer en material ui emotion
 * ajouter les gnomes de nuits agitées
 
