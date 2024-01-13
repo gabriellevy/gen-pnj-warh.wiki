@@ -1,6 +1,6 @@
 # En cours : 
 
-* ajouter les talents (j'en suis à : colporteur)
+* ajouter les talents (j'en suis à : messager)
 * passer en material ui emotion
 * ajouter les gnomes de nuits agitées
 
