@@ -1,6 +1,6 @@
 # En cours : 
 
-* ajouter les talents (j'en suis à : érudit)
+* ajouter les talents (j'en suis à : nonne)
 * passer en material ui emotion
 * ajouter les gnomes de nuits agitées
 
