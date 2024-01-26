@@ -1,6 +1,5 @@
 # En cours : 
 
-* définir aléatoirement les compétences et talents "au choix" comme le dieu des prêtres etc
 * ajouter les talents (j'en suis à : nonne)
 * passer en material ui emotion
 * ajouter les gnomes de nuits agitées
@@ -18,6 +17,7 @@
 * scanner mes livres et ajouter les portraits
 
 ## Général
+* définir aléatoirement les compétences et talents "au choix" comme le dieu des prêtres etc
 * ajouter des régions et villes d'origine (cf le lieu de naissance pour les humains (cf p11 livre de l'aventurier))
 * ajouter des caracs abrégées prises sur le panneau de MJ
 * ajouter les clans hobbits
