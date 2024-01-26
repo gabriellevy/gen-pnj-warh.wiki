@@ -1,7 +1,6 @@
 # En cours : 
 
 * ajouter les talents (j'en suis à : nonne)
-* passer en material ui emotion
 * ajouter les gnomes de nuits agitées
 
 # A faire : 
@@ -31,6 +30,7 @@
 * mettre en valeur/en gras les talents importants
 
 ## Niveau supérieur
+* passer en material ui emotion ?
 * Faire des générateurs combinés par exemple "intérieur de taverne de Ubersreik" qui génère 2D10 personnages aléatoires et enregistre leur capture d'écran quelque part
 * ajouter des traits de caractères et des traits physiques voire des types génériques de persos (du genre Angelo de "le hussard sur les toits")
 * permission d'éditer les compétences et d'ajouter des talents et traits manuellement
