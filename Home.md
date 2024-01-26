@@ -1,5 +1,6 @@
 # En cours : 
 
+* définir aléatoirement les compétences et talents "au choix" comme le dieu des prêtres etc
 * ajouter les talents (j'en suis à : nonne)
 * passer en material ui emotion
 * ajouter les gnomes de nuits agitées
