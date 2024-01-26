@@ -1,6 +1,6 @@
 # En cours : 
 
-* ajouter les talents (j'en suis à : nonne)
+* ajouter les talents (j'en suis à : batelier)
 * ajouter les gnomes de nuits agitées
 
 # A faire : 
