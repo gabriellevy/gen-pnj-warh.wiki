@@ -16,6 +16,7 @@
 * scanner mes livres et ajouter les portraits
 
 ## Général
+* ajouter les possessions de base des carrières
 * définir aléatoirement les compétences et talents "au choix" comme le dieu des prêtres etc
 * ajouter des régions et villes d'origine (cf le lieu de naissance pour les humains (cf p11 livre de l'aventurier))
 * ajouter des caracs abrégées prises sur le panneau de MJ
